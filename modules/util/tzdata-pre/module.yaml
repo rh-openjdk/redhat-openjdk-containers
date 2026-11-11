@@ -1,0 +1,10 @@
+schema_version: 1
+name: jboss.container.util.tzdata-pre
+version: '1.0'
+description: |
+  Removes the tzdata package. This is a pre-dependency for the tzdata
+  module, and is not expected to be referenced directly by image
+  descriptors.
+
+execute:
+- script: execute.sh
