@@ -11,3 +11,7 @@ konflux:
       - ppc64le
       - s390x
     installWeakDeps: false
+    reinstallPackages:
+      - tzdata
+    upgradePackages:
+      - tzdata
