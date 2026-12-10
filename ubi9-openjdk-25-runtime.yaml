@@ -32,6 +32,8 @@ labels:
   value: "https://github.com/rh-openjdk/redhat-openjdk-containers"
 - name: "org.opencontainers.image.revision"
   value: "ubi9"
+- name: "cpe"
+  value: "cpe:/a:redhat:openjdk_containers:1.25::el9"
 
 envs:
 - name: "JBOSS_IMAGE_NAME"
