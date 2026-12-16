@@ -3,12 +3,13 @@ name: jboss.container.util.tzdata
 version: '1.0'
 description: Reinstall the tzdata package, to ensure zoneinfo is present.
 
-# if the base image tzdata version is not available on the RPM mirrors (such as
-# when it has been updated), the reinstall action will fail. To prevent this,
-# run pkg-update first.
+# Forcibly remove the existing tzdata package first. This is necessary
+# (instead of using microdnf reinstall) if the available tzdata NVR on
+# configured mirrors does not match the installed NVR.
 modules:
   install:
-  - name: jboss.container.util.pkg-update
+  - name: jboss.container.util.tzdata-pre
 
-execute:
-- script: execute.sh
+packages:
+  install:
+    - tzdata
