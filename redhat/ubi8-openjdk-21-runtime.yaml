@@ -11,8 +11,6 @@ konflux:
       - ppc64le
       - s390x
     installWeakDeps: false
-    moduleEnable:
-    - "maven:3.8"
     reinstallPackages:
     - tzdata
     upgradePackages:
