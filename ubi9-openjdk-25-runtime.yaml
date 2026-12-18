@@ -33,7 +33,7 @@ labels:
 - name: "org.opencontainers.image.revision"
   value: "ubi9"
 - name: "cpe"
-  value: "cpe:/a:redhat:openjdk_containers:1.25::el9"
+  value: "cpe:/a:redhat:openjdk_containers:1.24::el9"
 
 envs:
 - name: "JBOSS_IMAGE_NAME"
